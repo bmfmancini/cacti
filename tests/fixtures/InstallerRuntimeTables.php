@@ -202,7 +202,7 @@ $complete_deleted = count($deleted);
 
 // Later steps still compare install_version. A missing (NULL) row must reach that
 // comparison as a string and be treated as a mismatch.
-$settings['install_step'] = Installer::STEP_ERROR;
+$settings = ['install_step' => Installer::STEP_ERROR];
 $compare = [];
 $deleted = [];
 $error_stopped = false;
